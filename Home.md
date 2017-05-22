@@ -1,3 +1,3 @@
 Welcome to the hitchhikify wiki!
 
-![ERD Diagram](images/ERD.png)
+![ERD Diagram](https://raw.githubusercontent.com/wiki/HitchhikifyTeam/hitchhikify/images/ERD.png)
