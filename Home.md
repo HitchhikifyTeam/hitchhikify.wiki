@@ -22,3 +22,4 @@ Term | Definition | Synonyms
 Trip | Series of multiple rides separated by waiting periods that bring a hitchhiker to some destination | Hitchhiking trip
 Ride | Traveling a part of the route to the final destination in one car, usually without stops. A trip normally consists of multiple rides. | 
 Hitchhiker | Registered user who uses the app for tracking his/her statistics during hitchhiking | 
+Active trip |  |
