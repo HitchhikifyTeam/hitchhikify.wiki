@@ -19,25 +19,31 @@ Start a ride
 <tr>
 <td><b>Goal</b></td>
 <td>
-
+As a hitchhiker I want to be able to tell the system that the next ride have been started so that the system calculates my statistics correctly. 
 </td>
 </tr>
 <tr>
 <td><b>Roles</b></td>
 <td>
-
+Hitchhiker
 </td>
 </tr>
 <tr>
 <td><b>Preconditions and Input</b></td>
 <td>
-
+<ul>
+<li>Hitchhiker has one active trip</li>
+<li>App is in the state 'Waiting for a ride'</li>
+</ul>
 </td>
 </tr>
 <tr>
 <td><b>Description</b></td>
 <td>
-
+<ol>
+<li>Hitchhiker initiates starting a ride</li>
+<li>System changes the state to 'During the ride' and starts showing the number of kilometers since the start of the ride, time elapsed, average speed</li>
+</ol>
 </td>
 </tr>
 <tr>
@@ -73,19 +79,19 @@ Start a ride
 <tr>
 <td><b>Postconditions and output</b></td>
 <td>
-
+The system is in the 'During the ride state'
 </td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td></td><td><b>SSA1</b></td>
+<td></td><td><b>SSA2</b></td>
 </tr>
 <tr>
 <td><b>Name</b></td>
 <td>
-
+Get out of the car
 </td>
 </tr>
 <tr>
