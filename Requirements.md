@@ -5,6 +5,7 @@
 [Click here to edit the diagram](https://www.draw.io/?title=ERD.png&url=https%3A%2F%2Fraw.githubusercontent.com%2Fwiki%2FHitchhikifyTeam%2Fhitchhikify%2Fimages%2Fusecases.png%3Ft%3D0)
 
 One more use case: When the user is not moving send notification and ask if the ride is over
+Another one: view statistics
 
 ### Use case descriptions
 
