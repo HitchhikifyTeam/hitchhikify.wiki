@@ -44,8 +44,16 @@ Hitchhiker
 <td><b>Description</b></td>
 <td>
 <ol>
-<li>Hitchhiker initiates starting a ride</li>
-<li>System changes the state to 'During the ride' and starts showing the number of kilometers since the start of the ride, time elapsed, average speed</li>
+<li>Hitchhiker executes 'Start ride' function</li>
+<li>System changes the state to 'During the ride' and starts showing the number of kilometers since the start of the ride and statistics of the whole trip:
+<ul>
+<li>number of rides = number of cars</li>
+<li>duration of the trip</li>
+<li>kilometers since the beginning of the trip</li>
+<li>average speed for the whole trip</li>
+</ul>
+see [the mockup](https://github.com/HitchhikifyTeam/hitchhikify/wiki/Mockups#mockup-1)
+</li>
 </ol>
 </td>
 </tr>
@@ -82,7 +90,7 @@ Hitchhiker
 <tr>
 <td><b>Postconditions and output</b></td>
 <td>
-The system is in the 'During the ride state'
+The system is in the 'Ride' state
 </td>
 </tr>
 </table>
@@ -94,31 +102,42 @@ The system is in the 'During the ride state'
 <tr>
 <td><b>Name</b></td>
 <td>
-Get out of the car
+Finish a ride
 </td>
 </tr>
 <tr>
 <td><b>Goal</b></td>
 <td>
-
+As a hitchiker i want to be able to tell the system that the ride is over so that the system calculates my statistics correctly.
 </td>
 </tr>
 <tr>
 <td><b>Roles</b></td>
 <td>
-
+Hitchhiker
 </td>
 </tr>
 <tr>
 <td><b>Preconditions and Input</b></td>
 <td>
-
+The system is in the state 'Ride'
 </td>
 </tr>
 <tr>
 <td><b>Description</b></td>
 <td>
-
+<ol>
+<li>Hitchhiker executes 'Finish ride' function</li>
+<li>System changes the state to 'Waiting for the ride' and starts showing how much time the hitchhiker is waiting for the next ride and statistics of the whole trip:
+<ul>
+<li>number of rides = number of cars</li>
+<li>duration of the trip</li>
+<li>kilometers since the beginning of the trip</li>
+<li>average speed for the whole trip</li>
+</ul>
+see [the mockup](https://github.com/HitchhikifyTeam/hitchhikify/wiki/Mockups#mockup-2)
+</li>
+</ol>
 </td>
 </tr>
 <tr>
@@ -162,7 +181,7 @@ Get out of the car
 
 <table>
 <tr>
-<td></td><td><b>SSA1</b></td>
+<td></td><td><b>SSA3</b></td>
 </tr>
 <tr>
 <td><b>Name</b></td>
