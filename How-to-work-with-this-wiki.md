@@ -1,4 +1,4 @@
-## [How to edit images](#How-to-edit-images)
+## How to edit images
 
 If you find an easier way to edit images in this wiki, please share. So far steps are the following:
 1. Click edit link below the image
