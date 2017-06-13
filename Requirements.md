@@ -2,7 +2,7 @@
 
 ### Use Case Diagram
 ![Use-case Diagram](https://raw.githubusercontent.com/wiki/HitchhikifyTeam/hitchhikify/images/usecases.png)
-[Click here to edit the diagram](https://www.draw.io/?title=ERD.png&url=https%3A%2F%2Fraw.githubusercontent.com%2Fwiki%2FHitchhikifyTeam%2Fhitchhikify%2Fimages%2Fusecases.png%3Ft%3D0)
+[Click here to edit the diagram](https://www.draw.io/?title=ERD.png&url=https%3A%2F%2Fraw.githubusercontent.com%2Fwiki%2FHitchhikifyTeam%2Fhitchhikify%2Fimages%2Fusecases.png%3Ft%3D0), you can read [here](https://github.com/HitchhikifyTeam/hitchhikify/wiki/How-to-work-with-this-wiki#how-to-edit-images) how to edit images
 
 One more use case: When the user is not moving send notification and ask if the ride is over
 Another one: view statistics
