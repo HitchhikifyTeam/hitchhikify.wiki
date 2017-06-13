@@ -7,3 +7,5 @@ If you find an easier way to edit images in this wiki, please share. So far step
 1. Replace the corresponding image in your local hitchhiking.wiki repo with the downloaded image.
 1. Commit and push the change
 1. Check if the updated version of the image is displayed in the wiki (?t=0 to bypass caches)
+
+[sample](#how-to-edit-images)
