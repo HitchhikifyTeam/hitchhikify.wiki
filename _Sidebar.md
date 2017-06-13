@@ -1,5 +1,7 @@
 [[Home]]
 
+[[How to work with this wiki]]
+
 [[Requirements]]
 
 [[Architecture]]
