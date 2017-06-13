@@ -52,7 +52,7 @@ Hitchhiker
 <li>kilometers since the beginning of the trip</li>
 <li>average speed for the whole trip</li>
 </ul>
-see [the mockup](https://github.com/HitchhikifyTeam/hitchhikify/wiki/Mockups#mockup-1)
+see <a href="https://github.com/HitchhikifyTeam/hitchhikify/wiki/Mockups#mockup-1">the mockup</a>
 </li>
 </ol>
 </td>
@@ -135,7 +135,7 @@ The system is in the state 'Ride'
 <li>kilometers since the beginning of the trip</li>
 <li>average speed for the whole trip</li>
 </ul>
-see [the mockup](https://github.com/HitchhikifyTeam/hitchhikify/wiki/Mockups#mockup-2)
+see <a href="https://github.com/HitchhikifyTeam/hitchhikify/wiki/Mockups#mockup-2">the mockup</a>
 </li>
 </ol>
 </td>
