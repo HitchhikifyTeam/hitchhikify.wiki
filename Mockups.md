@@ -1,4 +1,4 @@
-## Mobile Client UI mockups
+### Mobile Client UI mockups
 
 You can read [here](https://github.com/HitchhikifyTeam/hitchhikify/wiki/How-to-work-with-this-wiki#how-to-edit-images) how to edit images
 
